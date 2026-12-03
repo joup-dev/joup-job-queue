@@ -1,0 +1,20 @@
+{
+  "name": "joup/queue",
+  "description": "Standalone WordPress background job queue plugin",
+  "type": "wordpress-plugin",
+  "license": "MIT",
+  "config": {
+    "autoloader-suffix": "JoupQueue"
+  },
+  "require": {
+    "php": ">=8.1"
+  },
+  "autoload": {
+    "psr-4": {
+      "JOUP\\Queue\\": "src/"
+    },
+    "files": [
+      "src/Shared/Html/functions.php"
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+# Up JobQueue
+#
+# File: .gitignore
+# Copyright John Upchurch
+
+.DS_Store
+
+/private/

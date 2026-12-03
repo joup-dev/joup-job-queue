@@ -1,0 +1,42 @@
+/* Joup Queue configuration. Copyright John Upchurch. MIT; retain attribution. */
+.joup-queue-configuration { max-width: 100%; min-width: 0; }
+.joup-queue-configuration .nav-tab-wrapper { margin-bottom: 20px; }
+.joup-queue-status-toolbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.joup-queue-counts { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px; margin: 16px 0 24px; }
+.joup-queue-counts > div { background: #fff; border: 1px solid #c3c4c7; padding: 14px 18px; }
+.joup-queue-counts strong { display: block; font-size: 26px; line-height: 1.5; }
+.joup-queue-table-scroll { max-width: 100%; overflow-x: auto; margin-bottom: 24px; }
+.joup-queue-table-scroll table { min-width: 700px; }
+.joup-queue-table-scroll .joup-queue-jobs { min-width: 1000px; }
+.joup-queue-table-scroll th, .joup-queue-table-scroll td { vertical-align: top; }
+.joup-queue-table-scroll small { display: block; }
+.joup-queue-date { white-space: nowrap; }
+.joup-queue-state { display: inline-block; padding: 3px 8px; border-radius: 3px; background: #f0f0f1; white-space: nowrap; }
+.joup-queue-state.state-completed { background: #008a20; color: #fff; }
+.joup-queue-state.state-failed { background: #b32d2e; color: #fff; }
+.joup-queue-state.state-running { background: #2271b1; color: #fff; }
+.joup-queue-state.state-scheduled { background: #fcf0c3; color: #3c434a; }
+.joup-queue-table-scroll progress { display: block; width: 110px; margin: 3px 0; }
+.joup-queue-error { min-width: 140px; max-width: 320px; overflow-wrap: anywhere; }
+.joup-queue-error summary { cursor: pointer; }
+.joup-queue-error pre { margin: 8px 0; white-space: pre-wrap; overflow-wrap: anywhere; font: inherit; }
+.joup-queue-table-scroll abbr { text-decoration: none; font-family: monospace; }
+#joup-queue-status [hidden] { display: none; }
+
+.joup-queue-cron-controls { margin: 12px 0; padding: 12px; border: 1px solid #dcdcde; background: #fff; }
+.joup-queue-cron-controls label { margin-left: 12px; }
+
+.jobqueue-settings [hidden] { display: none; }
+/* Stack the native section heading and radio controls, with room for wrapped choices. */
+.jobqueue-execution-mode { margin: 16px 0; }
+.jobqueue-mode-choices { display: flex; flex-wrap: wrap; gap: 12px 24px; margin-top: 12px; }
+
+.joup-queue-log-path { display: inline-flex; align-items: center; gap: 6px; max-width: 100%; flex-wrap: wrap; }
+.joup-queue-log-path code { margin: 0; }
+.joup-queue-log-access { font-size: 20px; font-weight: bold; }
+.joup-queue-log-access.is-writable { color: #008a20; }
+.joup-queue-log-access.is-unwritable { color: #d63638; }
+
+.joup-queue-log-output { box-sizing: border-box; width: 100%; max-height: 36rem; overflow: auto; padding: 12px; background: #fff; border: 1px solid #c3c4c7; white-space: pre; font-size: 13px; }
+
+.joup-queue-log-error { color: #d63638; }
