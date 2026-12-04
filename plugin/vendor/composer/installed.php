@@ -1,19 +1,19 @@
 <?php return array(
     'root' => array(
-        'name' => 'up/jobqueue',
+        'name' => 'joup/queue',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => '40e482d784a6ea8e0b24226827aee81e92138857',
+        'reference' => '0f7d19c4df70c3c35794392487f7a8814c77aea0',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
         'dev' => false,
     ),
     'versions' => array(
-        'up/jobqueue' => array(
+        'joup/queue' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => '40e482d784a6ea8e0b24226827aee81e92138857',
+            'reference' => '0f7d19c4df70c3c35794392487f7a8814c77aea0',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
